@@ -25,8 +25,16 @@ class TestSanitize(unittest.TestCase):
             for key in ("owner", "dept", "customer", "contact", "customerAddr",
                         "amount", "discount", "desc", "addr"):
                 self.assertEqual(proj.get(key), "", "字段 %s 没有被清空" % key)
-            self.assertEqual(proj.get("signs"), [])
-            self.assertEqual(proj.get("signCount"), "")
+            # 跟进记录按用户要求公开，只能有 date / note
+            for s in proj.get("signs") or []:
+                self.assertEqual(set(s.keys()), {"date", "note"})
+
+    def test_follow_records_are_public(self):
+        public = sanitize(load_fixture())
+        proj = public["projects"][0]
+        self.assertEqual(proj.get("signCount"), 3)
+        self.assertEqual(len(proj.get("signs")), 1)
+        self.assertEqual(proj["signs"][0]["note"], "拜访")
 
     def test_public_fields_are_kept(self):
         public = sanitize(load_fixture())
@@ -53,9 +61,9 @@ class TestSanitize(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("customer", " ".join(problems))
 
-    def test_assert_safe_detects_signs(self):
+    def test_assert_safe_detects_signs_extra_keys(self):
         public = sanitize(load_fixture())
-        public["projects"][0]["signs"] = [{"note": "签到"}]
+        public["projects"][0]["signs"] = [{"date": "2026-11-01", "note": "签到", "phone": "13800000000"}]
         ok, problems = assert_safe(public)
         self.assertFalse(ok)
 

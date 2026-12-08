@@ -127,7 +127,7 @@ def parse(matrix):
     for i, h in enumerate(headers):
         if h and h not in pos:
             pos[h] = i
-    sign_cols = [i for i, h in enumerate(headers) if h == "签到记录"]
+    sign_cols = [i for i, h in enumerate(headers) if h == "签到记录" or h.startswith("签到记录")]
 
     out = []
     for raw in matrix[1:]:
@@ -151,7 +151,7 @@ def parse(matrix):
         seen = {}
         fields = []
         for i, h in enumerate(headers):
-            if not h or h in SIGN_PAIR_HEADERS:
+            if not h or h in SIGN_PAIR_HEADERS or h.startswith("签到记录"):
                 continue
             if i >= len(raw):
                 break

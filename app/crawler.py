@@ -692,8 +692,9 @@ def attach_follow_records(client, cfg, row, pid):
                 "type": r.get("type") or ""}
 
     row["_follows"] = [brief(r) for r in recs]
-    # 只有 checkInType=1 的才算“签到”，网页导出就是这么过滤的
-    row["_signins"] = [brief(r) for r in recs if str(r.get("checkInType")) == "1"]
+    # 与站点导出「签到记录(近50次跟进)」保持一致：跟进记录全部计入，
+    # 不再只取 checkInType=1（否则 checkInType=2 的记录会丢，项目签到次数对不上）。
+    row["_signins"] = [brief(r) for r in recs]
 
     if cfg["crawl"].get("with_client", True):
         attach_project_contact(client, cfg, row, pid)
