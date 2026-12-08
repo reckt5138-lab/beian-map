@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 14:59:44",
+ "updated": "2026-12-09 03:06:47",
  "source": "青鸾 https://c.jbufa.com（公开脱敏版）",
  "sheet": "备案项目",
  "columns": 17,
@@ -3435,7 +3435,7 @@
    "district": "北京市"
   }
  ],
- "generated_at": "2026-12-08T14:59:44+08:00",
+ "generated_at": "2026-12-09T03:06:47+08:00",
  "public": true,
  "redacted": true,
  "field_policy": "config/public_fields.json"
