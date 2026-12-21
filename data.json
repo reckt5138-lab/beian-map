@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21 02:51:04",
+ "updated": "2026-12-22 02:54:09",
  "source": "青鸾 https://c.jbufa.com（公开脱敏版）",
  "sheet": "备案项目",
  "columns": 17,
- "count": 40,
+ "count": 41,
  "rows": [
   [
    "项目名称",
@@ -23,6 +23,25 @@
    "最后一次签到时间",
    "最后一次签到记录",
    "未跟进天数"
+  ],
+  [
+   "北京西站北广场二层休息室",
+   "智能疏散 ",
+   "直销项目",
+   "备案项目",
+   "民商用/商业服务建筑",
+   "维修改造",
+   "封顶",
+   "客户介绍 客户介绍",
+   "2026/12/21",
+   "2027/01/11",
+   "2026/12/21",
+   "否",
+   "是 其他",
+   1,
+   "2026/12/21",
+   "疏散签订合同",
+   "2026-12-21 14:54:46"
   ],
   [
    "康菲中国北京市分公司气体灭火系统更换工程",
@@ -680,14 +699,14 @@
    "挖槽",
    "工程公司 客户",
    "2025/03/18",
-   "2026/12/22",
+   "2027/01/11",
    "2025/03/18",
    "否",
    "否",
-   32,
-   "2026/12/01",
-   "推进东坝项目三期，五期，疏散使用青鸟",
-   "2026-12-01 10:30:48"
+   33,
+   "2026/12/21",
+   "明年4.5月份预计进设备东坝项目对账",
+   "2026-12-21 09:32:24"
   ],
   [
    "北京市朝阳区东坝车辆基地综合利用项目二期",
@@ -786,6 +805,64 @@
   ]
  ],
  "projects": [
+  {
+   "addr": "",
+   "owner": "",
+   "dept": "",
+   "area": "",
+   "customer": "",
+   "contact": "",
+   "customerAddr": "",
+   "customerType": "",
+   "customerQual": "",
+   "amount": "",
+   "discount": "",
+   "desc": "",
+   "evac": "",
+   "quoteTimes": "",
+   "quoted": "",
+   "contractNo": "",
+   "contractNoText": "",
+   "contractStatus": "",
+   "contractAmount": "",
+   "receivedAmount": "",
+   "unreceivedAmount": "",
+   "collectionRate": "",
+   "products": "",
+   "deliveries": "",
+   "shippedAmount": "",
+   "projectCode": "",
+   "status": "",
+   "dealTime": "",
+   "name": "北京西站北广场二层休息室",
+   "product": "智能疏散",
+   "classify": "备案项目",
+   "ptype": "民商用/商业服务建筑",
+   "build": "维修改造",
+   "stage": "封顶",
+   "filing": "2026-12-21",
+   "expire": "2027-01-11",
+   "created": "2026-12-21",
+   "lastSign": "2026-12-21",
+   "signCount": "1",
+   "source": "客户介绍 客户介绍",
+   "lastRecord": "疏散签订合同",
+   "duration": "",
+   "vertical": "",
+   "signs": [
+    {
+     "date": "2026-12-21",
+     "note": "疏散签订合同"
+    }
+   ],
+   "fields": {},
+   "pkind": "filing",
+   "pkindLabel": "备案项目",
+   "lat": 39.85693,
+   "lng": 116.288,
+   "geo": "district",
+   "district": "丰台区"
+  },
   {
    "addr": "",
    "owner": "",
@@ -3086,15 +3163,19 @@
    "build": "新建",
    "stage": "挖槽",
    "filing": "2025-03-18",
-   "expire": "2026-12-22",
+   "expire": "2027-01-11",
    "created": "2025-03-18",
-   "lastSign": "2026-12-01",
-   "signCount": "32",
+   "lastSign": "2026-12-21",
+   "signCount": "33",
    "source": "工程公司 客户",
-   "lastRecord": "推进东坝项目三期，五期，疏散使用青鸟",
+   "lastRecord": "明年4.5月份预计进设备东坝项目对账",
    "duration": "",
    "vertical": "",
    "signs": [
+    {
+     "date": "2026-12-21",
+     "note": "明年4.5月份预计进设备东坝项目对账"
+    },
     {
      "date": "2026-12-01",
      "note": "推进东坝项目三期，五期，疏散使用青鸟"
@@ -3775,7 +3856,7 @@
    "district": "北京市"
   }
  ],
- "generated_at": "2026-12-21T02:51:04+08:00",
+ "generated_at": "2026-12-22T02:54:09+08:00",
  "public": true,
  "redacted": true,
  "field_policy": "config/public_fields.json"
