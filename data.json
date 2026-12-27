@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27 05:44:07",
+ "updated": "2026-12-28 06:09:52",
  "source": "青鸾 https://c.jbufa.com（公开脱敏版）",
  "sheet": "备案项目",
  "columns": 17,
- "count": 47,
+ "count": 46,
  "rows": [
   [
    "项目名称",
@@ -479,25 +479,6 @@
    "2026/12/08",
    "与成都经销商沟通，等消息",
    "2026-12-08 14:32:21"
-  ],
-  [
-   "报价专用2",
-   "报警 ",
-   "直销项目",
-   "备案项目",
-   "民商用/商业服务建筑",
-   "维修改造",
-   "封顶",
-   "扫街 扫街",
-   "2026/11/16",
-   "2026/12/27",
-   "2026/11/16",
-   "否",
-   "否",
-   2,
-   "2026/12/06",
-   "报价专用",
-   "2026-12-06 19:52:00"
   ],
   [
    "北京电源天空之境装修工程项目",
@@ -2358,68 +2339,6 @@
    "lng": 104.043,
    "geo": "exact",
    "district": "成都市"
-  },
-  {
-   "addr": "",
-   "owner": "",
-   "dept": "",
-   "area": "",
-   "customer": "",
-   "contact": "",
-   "customerAddr": "",
-   "customerType": "",
-   "customerQual": "",
-   "amount": "",
-   "discount": "",
-   "desc": "",
-   "evac": "",
-   "quoteTimes": "",
-   "quoted": "",
-   "contractNo": "",
-   "contractNoText": "",
-   "contractStatus": "",
-   "contractAmount": "",
-   "receivedAmount": "",
-   "unreceivedAmount": "",
-   "collectionRate": "",
-   "products": "",
-   "deliveries": "",
-   "shippedAmount": "",
-   "projectCode": "",
-   "status": "",
-   "dealTime": "",
-   "name": "报价专用2",
-   "product": "报警",
-   "classify": "备案项目",
-   "ptype": "民商用/商业服务建筑",
-   "build": "维修改造",
-   "stage": "封顶",
-   "filing": "2026-11-16",
-   "expire": "2026-12-27",
-   "created": "2026-11-16",
-   "lastSign": "2026-12-06",
-   "signCount": "2",
-   "source": "扫街 扫街",
-   "lastRecord": "报价专用",
-   "duration": "",
-   "vertical": "",
-   "signs": [
-    {
-     "date": "2026-12-06",
-     "note": "报价专用"
-    },
-    {
-     "date": "2026-11-16",
-     "note": "报价专用"
-    }
-   ],
-   "fields": {},
-   "pkind": "filing",
-   "pkindLabel": "备案项目",
-   "lat": 39.991,
-   "lng": 116.315,
-   "geo": "exact",
-   "district": "海淀区"
   },
   {
    "addr": "",
@@ -4338,7 +4257,7 @@
    "district": "北京市"
   }
  ],
- "generated_at": "2026-12-27T05:44:07+08:00",
+ "generated_at": "2026-12-28T06:09:52+08:00",
  "public": true,
  "redacted": true,
  "field_policy": "config/public_fields.json"
